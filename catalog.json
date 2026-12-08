@@ -1,0 +1,25 @@
+{
+ "id": "w209",
+ "title": "化度寺碑",
+ "yomi": "けどじひ",
+ "aliases": [],
+ "writer": "欧陽詢",
+ "writerYomi": "おうようじゅん",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "宋拓化度寺碑",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000020_%E5%AE%8B%E6%8B%93%E5%8C%96%E5%BA%A6%E5%AF%BA%E7%A2%91_%E5%86%8A.pdf",
+   "images": "7 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
